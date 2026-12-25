@@ -2,7 +2,9 @@
 
 Live site: https://solarworksmichigan.com
 
-Single-file site (`index.html`). No build step.
+The whole site lives in `index.html`. The other `.html` files are copies of it, one per page address, each with its own title and share preview.
+
+To change the site: edit `index.html`, run `python3 make_pages.py`, then commit everything. Cloudflare needs no build step.
 
 Cloudflare Pages settings:
 - Framework preset: None
