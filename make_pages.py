@@ -40,7 +40,7 @@ PAGES = {
     "/services": ("Solar repair & service",
                   "Installer went out of business? Inverter throwing codes? Solar service on every major brand, across Michigan."),
     "/booking": ("Book a call with a solar technician",
-                 "Talk to a real solar technician. 15, 30 and 60 minute calls with set prices. Call or text (989) 313-3072 to pick a time."),
+                 "Talk to a real solar technician. 15, 30 and 60 minute calls with set prices."),
     "/faq": ("Solar questions, answered",
              "Straight answers about solar service, monitoring, parts, warranties and service area in Michigan."),
     "/about": ("About Jamie Hector",
